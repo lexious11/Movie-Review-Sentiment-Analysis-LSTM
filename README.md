@@ -91,6 +91,3 @@ The notebook includes:
 - Matplotlib
 
 ---
-
-**Author:** [Your Name]  
-**Student ID:** [Your Student ID]
